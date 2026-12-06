@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_login",
+  "package": "fastapi-login",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_login — مكتبة fastapi_login للغة APL للغة APL",
+  "description": "مكتبة fastapi_login للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_login.",
+  "entry": "fastapi_login_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-login"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_login"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_login"
+}
